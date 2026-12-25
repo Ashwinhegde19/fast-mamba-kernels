@@ -62,7 +62,9 @@ Run `benchmarks/speed.py` to measure your own.
 - Scan against a float64 calculation: relative error at most 3.7e-07.
 - Next-token scores over 60 steps against the float32 model: mean error 0.040, against 0.069 for transformers in float16,
   with the same top choice every time.
-- Five sample prompts, 60 new tokens each: identical text to transformers.
+- Greedy text over 36 prompts, 20 new tokens each: the same as the float32 model on 33, against 25 for transformers in
+  float16. Where fast-mamba differed, the two best tokens were within 0.006 in score. So its text can differ from
+  transformers in float16, usually because it is closer to float32.
 
 ## Limits
 
