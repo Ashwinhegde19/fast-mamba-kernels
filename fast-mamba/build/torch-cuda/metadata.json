@@ -1,0 +1,21 @@
+{
+  "name": "fast-mamba",
+  "id": "_fast_mamba_cuda_v1",
+  "version": 1,
+  "build-layout": "files",
+  "kernels-minver": "0.14.0",
+  "license": "Apache-2.0",
+  "python-depends": [],
+  "kernel-depends": [],
+  "backend": {
+    "type": "cuda"
+  },
+  "digest": {
+    "algorithm": "sha256",
+    "files": {
+      "__init__.py": "5rSeUZH/fxAMBUYmt+q1tnHT/L1Qj+nFZL9D4euQbfA=",
+      "fast_mamba.py": "uvzjNifIRPZkOaHdB53pPHleK/qhs8auqXDPbpcdKk0=",
+      "power.py": "V/UZza2H8/QaGBB6HowxjIQtpjU7eZvNY0vKYEXPz4I="
+    }
+  }
+}

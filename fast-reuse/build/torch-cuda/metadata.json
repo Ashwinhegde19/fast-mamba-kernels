@@ -1,0 +1,22 @@
+{
+  "name": "fast-reuse",
+  "id": "_fast_reuse_cuda_v1",
+  "version": 1,
+  "build-layout": "files",
+  "kernels-minver": "0.14.0",
+  "license": "Apache-2.0",
+  "python-depends": [],
+  "kernel-depends": [],
+  "backend": {
+    "type": "cuda"
+  },
+  "digest": {
+    "algorithm": "sha256",
+    "files": {
+      "__init__.py": "H3BDrqeYt3i+OaK9le7Q4dD+LomTelrFC4+CW2LGyzU=",
+      "audio.py": "MLG/D9B4sjHJJCINV//WZdEOthDcPlrPstypIWIaQFw=",
+      "fast_reuse.py": "3DI2l0PwUzLmUhsBuI/INDfi3M30NHIXAJODuLJ2eUI=",
+      "power.py": "V/UZza2H8/QaGBB6HowxjIQtpjU7eZvNY0vKYEXPz4I="
+    }
+  }
+}
