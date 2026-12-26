@@ -13,13 +13,28 @@ checks and limits. Results from other GPUs are welcome: please open an issue.
 
 ## Try it
 
-The packages follow the layout of Hugging Face's [`kernels`](https://github.com/huggingface/kernels) library. They are not
-on the Hub yet, so load them from a copy of this repository. Install PyTorch with CUDA first, then:
+Both packages are on the Hugging Face Hub, as [ashwinhegde19/fast-reuse](https://huggingface.co/kernels/ashwinhegde19/fast-reuse)
+and [ashwinhegde19/fast-mamba](https://huggingface.co/kernels/ashwinhegde19/fast-mamba), and load with the
+[`kernels`](https://github.com/huggingface/kernels) library. Install PyTorch with CUDA first, then:
+
+```bash
+pip install kernels transformers einops safetensors huggingface_hub numpy
+```
+
+```python
+from kernels import get_kernel
+
+reuse = get_kernel("ashwinhegde19/fast-reuse", version=1, trust_remote_code=True)
+fast_mamba = get_kernel("ashwinhegde19/fast-mamba", version=1, trust_remote_code=True)
+```
+
+`trust_remote_code=True` is needed because these are personal repositories. Read the code before you run it.
+
+To run the example and the benchmark, copy this repository:
 
 ```bash
 git clone https://github.com/Ashwinhegde19/fast-mamba-kernels
 cd fast-mamba-kernels
-pip install kernels transformers einops safetensors huggingface_hub numpy
 ```
 
 Clean up a voice recording (16-bit `.wav`):
@@ -34,7 +49,7 @@ Measure text generation:
 python fast-mamba/benchmarks/speed.py fast-mamba
 ```
 
-From Python:
+The last argument loads the local copy instead of the one on the Hub. To do the same from Python:
 
 ```python
 from pathlib import Path
